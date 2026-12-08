@@ -1,0 +1,40 @@
+"Amhst 5hr-daily '18-'20"    -> amherst/3yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Davis 5hr-daily '14-'16"    -> davis/3yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Huron 5hr-daily '14-'16"    -> huron/3yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Snt.Barb 5hr-daily '14-'16" -> santa_barbara/3yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"LaJolla 5hr-daily '14-'16"  -> la_jolla/3yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Davis 5hr-daily '11-'16"    -> davis/6yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Huron 5hr-daily '11-'16"    -> huron/6yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"Snt.Barb 5hr-daily '11-'16" -> santa_barbara/6yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+"LaJolla 5hr-daily '11-'16"  -> la_jolla/6yr  missing=[] unmatched=['Clearsky DHI', 'Clearsky DNI', 'Wind Direction']
+
+sky-label leak check: OK
+
+sheet              rows rows/day NaN pw zero pw  max kW  dates
+amherst 3yr       12056  11-11        4     136   132.0  2018-01-01..2020-12-31
+davis 3yr         12056  11-11        0       0   258.7  2014-01-01..2016-12-31
+davis 6yr         24112  11-11        0      11   262.8  2011-01-01..2016-12-31
+huron 3yr         12056  11-11        0       0    76.6  2014-01-01..2016-12-31
+huron 6yr         24112  11-11        0      11    77.0  2011-01-01..2016-12-31
+la_jolla 3yr      12056  11-11        0       0    72.3  2014-01-01..2016-12-31
+la_jolla 6yr      24112  11-11        0      11    72.3  2011-01-01..2016-12-31
+santa_barbara 3yr  12056  11-11        0       0    76.3  2014-01-01..2016-12-31
+santa_barbara 6yr  24112  11-11        0      11    76.7  2011-01-01..2016-12-31
+davis: 3-yr sheet == tail of 6-yr sheet: True
+huron: 3-yr sheet == tail of 6-yr sheet: True
+santa_barbara: 3-yr sheet == tail of 6-yr sheet: True
+la_jolla: 3-yr sheet == tail of 6-yr sheet: True
+
+city           hist  train  test outages  test window
+amherst           3   9644  2408       0  2020-05-26 14:00:00 .. 2020-12-31 15:00:00
+davis             3   9644  2412       0  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+davis             6  21689  2412      11  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+huron             3   9644  2412       0  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+huron             6  21689  2412      11  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+la_jolla          3   9644  2412       0  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+la_jolla          6  21689  2412      11  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+santa_barbara     3   9644  2412       0  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+santa_barbara     6  21689  2412      11  2016-05-26 14:00:00 .. 2016-12-31 15:00:00
+
+PASS
+TIME check_data 10 s
