@@ -5,6 +5,9 @@ workbook: classification, regression, dimension reduction, semi-supervised
 learning and transfer learning. Every reported number is in `results/results.csv`.
 Each row carries the git commit that produced it.
 
+## Report
+The video and the written report are located in the /report folder.
+
 ## Setup
 I tested the code with Python 3.15.2 on macOS (Apple M2, CPU only).
 `requirements.txt` pins the exact package versions.
