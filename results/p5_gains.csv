@@ -1,0 +1,7 @@
+k,best_zeroshot,best_fewshot,best_transfer,gain_vs_zeroshot,gain_vs_fewshot
+10,zeroshot_gbm 0.1745,fewshot_mlp 0.2573,recal_shrunk 0.1830 ± 0.0098,-0.0086,0.0743
+50,zeroshot_gbm 0.1745,fewshot_ridge 0.1898,recal_shrunk 0.1744 ± 0.0000,0.0,0.0153
+100,zeroshot_gbm 0.1745,fewshot_gbm 0.1845,recal_shrunk 0.1747 ± 0.0005,-0.0003,0.0098
+500,zeroshot_gbm 0.1745,fewshot_ridge 0.1626,finetune_mlp 0.1580 ± 0.0024,0.0165,0.0046
+1000,zeroshot_gbm 0.1745,fewshot_ridge 0.1632,finetune_mlp 0.1582 ± 0.0021,0.0162,0.005
+all,zeroshot_gbm 0.1745,fewshot_gbm 0.1567,stack_gbm 0.1549 ± 0.0000,0.0196,0.0019
